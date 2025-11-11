@@ -10,3 +10,4 @@ pdfplumber
 tqdm
 openai
 langchain
+langchain-text-splitters
