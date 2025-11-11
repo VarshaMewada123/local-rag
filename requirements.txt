@@ -1,0 +1,12 @@
+streamlit
+sentence-transformers
+chromadb
+faiss-cpu
+pydantic
+fastapi
+uvicorn
+python-docx
+pdfplumber
+tqdm
+openai
+langchain
